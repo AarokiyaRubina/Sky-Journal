@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="booksty.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <div class="book">
+        <nav>
+            <h1>SKY BOOK</h1>
+        </nav>
+    </div>
+    <div class="over" id="over">
+
+        <div class="Author" id="container">
+            <h2 id="title"> Pedagogy of the Oppressed</h2>
+            <h3 id="authorname">Author: Paulo Freire</h3>
+            <p id="para">A powerful book about education and social change.It talks about critical thinking and empowering
+                students through learning.</p>
+                <button onclick="delect(event)">Delecte <i class="fa-solid fa-trash-can"></i></button>
+            </div>
+        </div>
+    <div class="plus">
+        <button onclick="selectone()">+</button>
+    </div>
+    <div class="overall">
+        <div class="intext">
+            <!-- <label >Book Name</label><br> -->
+            <br>
+            <input id="input" type="text" placeholder="Enter book name"><br>
+
+            <!-- <label>Author Name</label> <br> --> <br>
+            <input id="input1" type="text" placeholder="Enter Author name">
+            <br>
+            <!-- <label >describe about the Book</label> -->
+            <textarea id="text"></textarea>
+            <button class="add" id="popmethod">Add</button>
+            <button class="cancel" onclick="cancel()">cancel</button>
+        </div>
+
+    </div>
+
+
+
+    <script src="bookdes.js"></script>
+</body>
+
+</html>
